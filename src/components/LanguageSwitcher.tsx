@@ -185,11 +185,11 @@ export default function LanguageSwitcher({
 
   // Default Dropdown for Navbar
   return (
-    <div className="notranslate relative inline-block text-left" ref={dropdownRef} translate="no">
+    <div className="notranslate relative inline-block text-left flex-shrink-0" ref={dropdownRef} translate="no">
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="notranslate inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-bold transition-all shadow-sm backdrop-blur-md hover:border-cyan-400/50"
+        className="notranslate inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-bold transition-all shadow-sm backdrop-blur-md hover:border-cyan-400/50 flex-shrink-0"
         aria-expanded={open}
         translate="no"
         title="Translate Website"
@@ -201,7 +201,7 @@ export default function LanguageSwitcher({
             renderFlagIcon(current, 'w-4 h-3')
           )}
         </span>
-        <span className="font-semibold text-xs">{current.code === 'en' ? 'English' : current.label}</span>
+        <span className="font-semibold text-xs max-w-[68px] min-[380px]:max-w-none truncate flex-shrink-0">{current.code === 'en' ? 'English' : current.label}</span>
         <ChevronDown
           className={`w-3.5 h-3.5 text-white/70 transition-transform duration-200 ${
             open ? 'rotate-180 text-cyan-300' : ''

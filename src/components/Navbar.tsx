@@ -239,7 +239,7 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
           max-w-7xl mx-auto
           px-3 sm:px-4 lg:px-8
           flex items-center justify-between
-          gap-2
+          gap-1.5 sm:gap-2
         "
       >
 
@@ -263,8 +263,8 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
                 transition-opacity duration-300
               "
               style={{
-                width: '170px',
-                margin: '-15px',
+                width: 'clamp(135px, 40vw, 170px)',
+                margin: '-14px 0',
               }}
             />
           </Link>
@@ -279,9 +279,9 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
                 notranslate
                 -mt-1
                 ml-1
-                text-[9px] sm:text-[10px]
+                text-[8px] min-[380px]:text-[9px] sm:text-[10px]
                 font-semibold
-                tracking-wider
+                tracking-normal min-[380px]:tracking-wider
                 text-white/75
                 hover:text-white
                 transition-colors
@@ -291,7 +291,7 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
               style={{
                 fontFamily: 'VIA, sans-serif',
                 fontWeight: 400,
-                letterSpacing: '0.06em',
+                letterSpacing: '0.02em',
               }}
             >
               We Care • We Train • We Place • You Grow
@@ -1336,7 +1336,7 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
         <div
           className="
             flex xl:hidden
-            items-center gap-2
+            items-center gap-1 sm:gap-2
             flex-shrink-0
           "
         >
@@ -1348,7 +1348,8 @@ export default function Navbar({ onApplyClick }: NavbarProps) {
             aria-label="Toggle menu"
             className="
               text-white
-              p-2
+              p-1.5 sm:p-2
+              flex-shrink-0
               rounded-lg
               hover:bg-white/10
               transition-colors
