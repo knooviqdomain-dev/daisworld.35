@@ -52,7 +52,7 @@ const QUICK_REPLIES = [
 
 interface KnowledgeRule {
   id: string;
-  category: 'vacancies' | 'partnership' | 'training' | 'salary' | 'countries' | 'sectors' | 'process' | 'about' | 'contact' | 'greetings' | 'gratitude';
+  category: 'vacancies' | 'partnership' | 'training' | 'salary' | 'countries' | 'sectors' | 'process' | 'about' | 'contact' | 'greetings' | 'gratitude' | 'services';
   keywords: string[];
   priority: number;
   reply: string;
